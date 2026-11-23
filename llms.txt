@@ -7,6 +7,9 @@
 - [Ana sayfa](https://kelimekancasi.com/): uygulamanın tanıtımı, nasıl çalıştığı ve sık sorulan sorular
 - [İngilizce kelime nasıl ezberlenir?](https://kelimekancasi.com/ingilizce-kelime-ezberleme.html): kanca (anahtar kelime) yöntemi ve aralıklı tekrar rehberi, kaynaklarıyla
 - [En sık kullanılan 1000 İngilizce kelime](https://kelimekancasi.com/en-sik-kullanilan-1000-ingilizce-kelime.html): sıklık sırasıyla Türkçe anlamları ve okunuşları
+- [YDS kelimeleri](https://kelimekancasi.com/yds-kelimeleri.html): çıkmış 29 YDS sınavında en sık geçen 100 kelime, Türkçe anlamları ve okunuşlarıyla; 10 örnek kart (kanca, hikâye, resim) ve sıradaki sınav tarihi
+- [YÖKDİL kelimeleri](https://kelimekancasi.com/yokdil-kelimeleri.html): çıkmış 38 YÖKDİL sınavında en sık geçen 100 kelime, Türkçe anlamları ve okunuşlarıyla; 10 örnek kart (kanca, hikâye, resim) ve sıradaki sınav tarihi
+- [YKS-DİL kelimeleri](https://kelimekancasi.com/yks-dil-kelimeleri.html): çıkmış 9 YKS-DİL sınavında en sık geçen 100 kelime, Türkçe anlamları ve okunuşlarıyla; 10 örnek kart (kanca, hikâye, resim) ve sıradaki sınav tarihi
 - [Google Play](https://play.google.com/store/apps/details?id=com.kelimekancasi.app): Android uygulaması
 - [App Store](https://apps.apple.com/tr/app/id6816336789): iPhone uygulaması
 - [Gizlilik politikası](https://kelimekancasi.com/gizlilik.html)

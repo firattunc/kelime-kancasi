@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YÖKDİL Kelimeleri: En Sık Çıkan 100 Kelime (Anlamları ve Okunuşları) · Kelime Kancası</title>
+<meta name="description" content="Çıkmış 38 YÖKDİL sınavında en çok geçen 100 İngilizce kelime, Türkçe anlamları ve okunuşlarıyla. 10 kelimenin kancası, hikâyesi ve resmi açık.">
+<meta name="theme-color" content="#2346B8">
+<meta property="og:type" content="article">
+<meta property="og:title" content="YÖKDİL kelimeleri: en sık çıkan 100 kelime">
+<meta property="og:description" content="Çıkmış 38 YÖKDİL sınavında en çok geçen 100 İngilizce kelime, Türkçe anlamları ve okunuşlarıyla. 10 kelimenin kancası, hikâyesi ve resmi açık.">
+<meta property="og:image" content="https://kelimekancasi.com/og.png">
+<meta property="og:url" content="https://kelimekancasi.com/yokdil-kelimeleri.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<style>
+
+  :root {
+    color-scheme: light dark;
+    --zemin: #F3F5F9; --yuzey: #FFFFFF; --cukur: #E8ECF3; --yazi: #151C2E; --soluk: #566077; --cizgi: #D2D8E3;
+    --mavi: #2346B8; --mavi-yumusak: #DDE5FA; --isaret: #FBE35A; --isaret-yazi: #151C2E;
+    --yesil: #1D7349; --yesil-yumusak: #DDF3E6; --kirmizi: #B3261E; --golge: 0 24px 60px -34px rgba(20, 30, 70, .45);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #0E1220; --yuzey: #161C2C; --cukur: #1C2336; --yazi: #E6E9F1; --soluk: #9AA3B9; --cizgi: #2A3350;
+      --mavi: #93AAFF; --mavi-yumusak: #1F2A50; --isaret: #E5CF47; --isaret-yazi: #10131C;
+      --yesil: #70D3A0; --yesil-yumusak: #16342A; --kirmizi: #FF8A80; --golge: 0 24px 60px -34px rgba(0, 0, 0, .8);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--zemin); color: var(--yazi);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--mavi); }
+  img { max-width: 100%; }
+  mark { background: var(--isaret); color: var(--isaret-yazi); padding: 0 5px; border-radius: 5px; font-weight: 800; }
+  /* Yan boşluk yalnızca .kap'ta; içerideki bloklar padding-block kullanır ki kenara yapışmasın. */
+  .kap { width: 100%; max-width: 1080px; margin: 0 auto; padding-inline: 20px; }
+
+  /* Üst */
+  header.ust { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--zemin) 88%, transparent);
+    backdrop-filter: blur(10px); border-bottom: 1px solid var(--cizgi); }
+  .ust .kap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+  .marka { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 19px; text-decoration: none; color: var(--yazi); }
+  .marka img { width: 34px; height: 34px; border-radius: 9px; }
+  .menu { display: flex; gap: 22px; font-weight: 700; font-size: 15px; }
+  .menu a { color: var(--soluk); text-decoration: none; }
+  .menu a:hover { color: var(--yazi); }
+
+  /* Giriş */
+  .giris { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 56px; align-items: center; padding-block: 56px 72px; }
+  .etiket { display: inline-block; background: var(--mavi-yumusak); color: var(--mavi); font-weight: 800; font-size: 14px;
+    padding: 6px 12px; border-radius: 999px; }
+  h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.03; letter-spacing: -0.03em; margin: 18px 0; font-weight: 900; }
+  h1 mark { padding: 0 10px; border-radius: 12px; }
+  .vaat { font-size: 20px; color: var(--soluk); margin: 0 0 28px; max-width: 36ch; }
+  .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .dugme { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; text-decoration: none;
+    padding: 15px 22px; border-radius: 14px; border: 1px solid transparent; }
+  .dugme.ana { background: var(--mavi); color: #fff; }
+  @media (prefers-color-scheme: dark) { .dugme.ana { color: #0E1220; } }
+  .dugme.ikincil { background: var(--yuzey); color: var(--yazi); border-color: var(--cizgi); }
+  .dugme[aria-disabled="true"] { opacity: .78; cursor: default; }
+  /* Bilgisayardan girene gösterilen App Store düğmesi: göze çarpsın. */
+  .dugme.yakinda { background: var(--isaret); color: var(--isaret-yazi); border-color: transparent; opacity: 1; }
+  .not { font-size: 14px; color: var(--soluk); margin: 14px 0 0; }
+  /* TikTok içi tarayıcı App Store'u açamaz: Safari'ye geçiş tarifi. */
+  .tiktok-ici { flex-basis: 100%; margin: 0; font-size: 16px; line-height: 1.45; padding: 12px 16px; border-radius: 14px;
+    background: var(--isaret); color: var(--isaret-yazi); }
+
+  /* Zincir (giriş görseli) */
+  .zincir { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 26px; padding: 26px; display: grid; gap: 4px; box-shadow: var(--golge); }
+  .halka { border: 2px solid var(--yazi); border-radius: 16px; padding: 12px 14px; text-align: center; }
+  .halka b { display: block; font-size: 28px; font-weight: 900; line-height: 1.2; }
+  .halka span { font-size: 13px; color: var(--soluk); font-weight: 600; }
+  .halka.kanca { background: var(--isaret); color: var(--isaret-yazi); border-color: var(--isaret); }
+  .halka.kanca span { color: var(--isaret-yazi); opacity: .75; }
+  .halka.sahne { background: var(--cukur); padding: 10px; display: grid; gap: 6px; }
+  .halka.sahne img { width: 100%; height: 170px; object-fit: contain; background: #fff; border-radius: 10px; display: block; }
+  .halka.sahne q { font-weight: 800; font-size: 15px; }
+  .halka.anlam { background: var(--mavi-yumusak); border-color: var(--mavi); color: var(--mavi); }
+  .ok { text-align: center; font-size: 13px; color: var(--soluk); font-style: italic; line-height: 1.35; }
+  .ok::before { content: "↓"; display: block; font-style: normal; font-size: 20px; line-height: 1.1; font-weight: 800; }
+
+  /* Güven şeridi */
+  .guven { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; padding-block: 0 8px; }
+  .guven div { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px; padding: 14px 16px; }
+  .guven b { display: block; font-size: 16px; }
+  .guven span { font-size: 13px; color: var(--soluk); }
+
+  /* Bölümler */
+  section { padding-block: 72px; }
+  section.acik { background: var(--yuzey); border-top: 1px solid var(--cizgi); border-bottom: 1px solid var(--cizgi); }
+  .ust-baslik { color: var(--mavi); font-weight: 900; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; }
+  h2 { font-size: clamp(28px, 4vw, 42px); letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 14px; font-weight: 900; }
+  h3 { letter-spacing: -0.01em; }
+  .alt-baslik { color: var(--soluk); font-size: 18px; margin: 0 0 36px; max-width: 62ch; }
+  .iki { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .metin p { color: var(--soluk); margin: 0 0 16px; }
+  .metin p strong { color: var(--yazi); }
+  .kutu { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 22px; padding: 24px; box-shadow: var(--golge); }
+  section.acik .kutu { background: var(--zemin); box-shadow: none; }
+  .kutu-baslik { font-size: 14px; font-weight: 800; color: var(--soluk); margin: 0 0 14px; }
+
+  /* Unutma eğrisi */
+  .egri { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; align-items: end; }
+  .egri div { display: grid; gap: 6px; text-align: center; font-size: 12px; font-weight: 700; color: var(--soluk); }
+  .egri i { display: block; height: 150px; background: var(--cukur); border-radius: 10px; position: relative; overflow: hidden; }
+  .egri i::after { content: ""; position: absolute; inset: auto 0 0 0; height: var(--h); background: var(--kirmizi); border-radius: 10px; }
+  .egri div:first-child i::after, .egri div:nth-child(2) i::after { background: var(--mavi); }
+
+  /* Adımlar */
+  .adimlar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .adim { background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 18px; padding: 22px; }
+  .adim .no { width: 38px; height: 38px; border-radius: 50%; background: var(--mavi); color: #fff; display: grid; place-items: center; font-weight: 900; margin-bottom: 12px; }
+  @media (prefers-color-scheme: dark) { .adim .no, .kutucuk.son b { color: #0E1220; } }
+  .adim h3 { margin: 0 0 6px; font-size: 20px; }
+  .adim p { margin: 0; color: var(--soluk); font-size: 16px; }
+
+  /* Kanca kaynakları */
+  .kaynak { display: grid; gap: 10px; }
+  .kaynak-satir { display: grid; grid-template-columns: 110px 20px auto minmax(0, 1fr); align-items: center; gap: 10px; }
+  .kaynak-satir .kelime { font-size: 22px; font-weight: 900; }
+  .kaynak-satir .kelime small { display: block; font-size: 14px; color: var(--mavi); font-weight: 700; line-height: 1.1; }
+  /* Harf vurgusu kelimeyi bölmesin: genel mark boşluğu burada sıfırlanır. */
+  .kaynak-satir .kelime mark { padding: 0; border-radius: 3px; }
+  .kaynak-satir .oka { color: var(--soluk); font-weight: 800; }
+  .kaynak-satir .kanca-yazi { background: var(--isaret); color: var(--isaret-yazi); font-weight: 900; padding: 2px 10px; border-radius: 8px; justify-self: start; }
+  .kaynak-satir .anlam { color: var(--mavi); font-weight: 800; text-align: right; }
+  .ayrac { height: 1px; background: var(--cizgi); margin: 10px 0; }
+
+  /* Büyük örnek kart */
+  .buyuk-kart { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 24px; overflow: hidden; box-shadow: var(--golge); }
+  .buyuk-kart img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; display: block; }
+  .buyuk-kart .govde { padding: 20px 22px 24px; display: grid; gap: 10px; }
+  .buyuk-kart .zincir-yazi { font-weight: 800; color: var(--soluk); font-size: 15px; }
+  .hikaye { margin: 0; font-size: 17px; }
+  .hikaye b { color: var(--mavi); }
+  .canlandir { background: var(--mavi-yumusak); color: var(--yazi); border-radius: 16px; padding: 16px 18px; margin-top: 8px; }
+  .canlandir strong { color: var(--mavi); }
+
+  /* Kart anatomisi */
+  .anatomi { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 36px; align-items: center; }
+  .mini-kart { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 22px; padding: 18px; display: grid; gap: 10px; box-shadow: var(--golge); }
+  section.acik .mini-kart { background: var(--zemin); box-shadow: none; }
+  .mini-kart .satir { display: flex; align-items: center; gap: 10px; }
+  .mini-kart .kelime { font-size: 30px; font-weight: 900; }
+  .mini-kart .okunus { color: var(--mavi); font-weight: 700; }
+  .ses { width: 34px; height: 34px; border-radius: 50%; background: var(--cukur); display: grid; place-items: center; margin-left: auto; font-size: 15px; }
+  .mini-kart img { width: 100%; height: 190px; object-fit: contain; background: #fff; border-radius: 14px; display: block; }
+  .mini-kart .ornek { background: var(--cukur); border-radius: 12px; padding: 10px 12px; font-size: 15px; display: flex; gap: 8px; align-items: center; }
+  .rozet-no { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--mavi); color: #fff;
+    font-size: 13px; font-weight: 900; flex: none; }
+  @media (prefers-color-scheme: dark) { .rozet-no { color: #0E1220; } }
+  .aciklamalar { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+  .aciklamalar li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; }
+  .aciklamalar b { display: block; font-size: 17px; }
+  .aciklamalar div > span { color: var(--soluk); font-size: 16px; }
+  /* Numara dairesi listedeki açıklama yazısının rengini ve boyutunu almasın. */
+  .aciklamalar .rozet-no { color: #fff; font-size: 13px; margin-top: 2px; }
+  @media (prefers-color-scheme: dark) { .aciklamalar .rozet-no { color: #0E1220; } }
+
+  /* Tekrar kutuları */
+  .kutucuklar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  .kutucuk { text-align: center; display: grid; gap: 8px; }
+  .kutucuk b { display: grid; place-items: center; height: 64px; border-radius: 16px; background: var(--cukur); font-size: 24px; font-weight: 900; border: 1px solid var(--cizgi); }
+  .kutucuk.son b { background: var(--yesil); color: #fff; border-color: var(--yesil); }
+  .kutucuk span { font-size: 14px; color: var(--soluk); font-weight: 700; }
+  .kural { display: grid; gap: 8px; margin-top: 20px; font-weight: 700; }
+  .kural .dogru { color: var(--yesil); }
+  .kural .yanlis { color: var(--kirmizi); }
+
+  /* İskele bandı */
+  .iskele { text-align: center; }
+  .iskele .yol { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; font-size: 22px; font-weight: 900; margin-top: 8px; }
+  .iskele .yol s { color: var(--soluk); text-decoration-thickness: 3px; }
+
+  /* Örnek kartlar */
+  .kartlar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .kart { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+  .kart img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; display: block; }
+  .kart-govde { padding: 18px 20px 22px; display: grid; gap: 8px; }
+  .kart h3 { margin: 0; font-size: 28px; font-weight: 900; }
+  .kart .okunus { color: var(--mavi); font-size: 17px; font-weight: 700; }
+  .anlam-yazi { margin: 0; font-weight: 700; }
+  .kart-kanca { margin: 0; font-size: 15px; color: var(--soluk); }
+  .kart .hikaye { font-size: 16px; }
+
+  /* Özellikler ve fiyat */
+  .ozellikler { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px; list-style: none; padding: 0; margin: 0; }
+  .ozellikler li { display: flex; gap: 12px; align-items: flex-start; }
+  .ozellikler li::before { content: "✓"; color: var(--yesil); font-weight: 900; }
+  .fiyat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .plan { background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 20px; padding: 24px; display: grid; gap: 10px; align-content: start; }
+  .plan.vurgu { border: 2px solid var(--mavi); background: var(--yuzey); }
+  .plan h3 { margin: 0; font-size: 22px; }
+  .plan .buyuk { font-size: 30px; font-weight: 900; letter-spacing: -0.02em; }
+  .plan ul { margin: 0; padding-left: 20px; color: var(--soluk); }
+  .paketler { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+  .paket { background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 16px; padding: 16px; }
+  .paket h3 { margin: 0 0 2px; font-size: 16px; }
+  .paket p { margin: 0; font-size: 14px; color: var(--soluk); }
+  .rozet { display: inline-block; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 999px; margin-bottom: 8px; background: var(--cukur); color: var(--soluk); }
+  .rozet.yesil { background: var(--yesil-yumusak); color: var(--yesil); }
+
+  /* SSS */
+  .sss { display: grid; gap: 10px; max-width: 820px; }
+  details { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px; padding: 4px 20px; }
+  section.acik details { background: var(--zemin); }
+  summary { cursor: pointer; font-weight: 800; padding: 14px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--mavi); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 0 0 16px; color: var(--soluk); }
+
+  /* Erken erişim ve kapanış */
+  .erken { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  .erken ol { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
+  .kapanis { text-align: center; }
+  .kapanis .alt-baslik { margin-inline: auto; }
+  .kapanis .dugmeler { justify-content: center; }
+
+  footer { padding-block: 36px 48px; color: var(--soluk); font-size: 14px; border-top: 1px solid var(--cizgi); }
+  footer .satirlar { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 1fr)); gap: 24px; }
+  footer b { color: var(--yazi); display: block; margin-bottom: 6px; }
+  footer p { margin: 0 0 6px; }
+
+  @media (max-width: 880px) {
+    .menu { display: none; }
+    .giris, .iki, .anatomi, .erken { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .giris { padding-block: 28px 48px; }
+    .guven { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Beş kutu iki sütuna sığmaz; sondaki "ücretsiz" kutusu tam genişlikte dursun. */
+    .guven div:last-child { grid-column: 1 / -1; }
+    .adimlar, .kartlar, .paketler, .fiyat, .ozellikler, footer .satirlar { grid-template-columns: minmax(0, 1fr); }
+    section { padding-block: 52px; }
+  }
+  @media (max-width: 480px) {
+    .kaynak-satir { grid-template-columns: 88px 16px auto minmax(0, 1fr); gap: 8px; }
+    .kaynak-satir .kelime { font-size: 19px; }
+    .kutucuklar { gap: 6px; }
+    .kutucuk span { font-size: 12px; }
+    .dugme { width: 100%; justify-content: center; }
+  }
+
+
+  /* Rehber, liste ve kelime sayfaları */
+  .ust-alan { padding-block: 48px 8px; }
+  .ust-alan > * { max-width: 780px; }
+  .ust-alan h1 { font-size: clamp(34px, 5.5vw, 54px); }
+  /* Genişlik sınırı kaba değil içeriğe: kap ortalanıp başlıktan sağa kaymasın (erken erişim sayfasıyla aynı). */
+  .yazi > * { max-width: 820px; }
+  .yazi p, .yazi li { font-size: 18px; }
+  .yazi h2 { margin-top: 12px; }
+  .kisa-cevap { background: var(--yuzey); border: 1px solid var(--cizgi); border-left: 6px solid var(--mavi); border-radius: 16px;
+    padding: 18px 22px; margin-top: 8px; box-shadow: var(--golge); font-size: 18px; }
+  .kisa-cevap > b:first-child { display: block; color: var(--mavi); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 6px; }
+  .madde-listesi { display: grid; gap: 12px; padding-left: 22px; }
+  .kanca-zinciri { font-size: clamp(22px, 3.2vw, 30px); font-weight: 900; margin: 8px 0; }
+  .kanca-zinciri b { color: var(--mavi); }
+  .ornek-kart { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; align-items: center; margin: 24px 0;
+    background: var(--zemin); border: 1px solid var(--cizgi); border-radius: 20px; padding: 16px; }
+  .ornek-kart img { width: 100%; height: auto; border-radius: 14px; background: #fff; }
+  .ornek-kart figcaption p { margin: 0 0 6px; }
+  .yazi .kutucuklar { margin: 24px 0; }
+  a.kart { text-decoration: none; color: inherit; }
+  a.kart img { height: auto; }
+  .kaynaklar li { font-size: 15px; color: var(--soluk); margin-bottom: 6px; }
+  .kaynak-baslik { margin-top: 48px; font-size: 24px; }
+  .cta h2 { font-size: 26px; margin: 0 0 8px; }
+  .cta p { color: var(--soluk); }
+  .cta-alan { margin-top: 36px; }
+  .liste-bolumu { padding-top: 32px; }
+  .gezinti-baslik { margin-top: 28px; }
+  .liste-gezinti, .ilgili { display: flex; flex-wrap: wrap; gap: 8px; }
+  .liste-gezinti a, .ilgili a { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 999px; padding: 6px 14px;
+    font-weight: 700; font-size: 15px; text-decoration: none; }
+  .ilgili a span { color: var(--soluk); font-weight: 400; }
+  section.acik .ilgili a { background: var(--zemin); }
+  .blok { margin-top: 40px; scroll-margin-top: 80px; }
+  .blok h2 { font-size: 26px; }
+  .tablo { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px; overflow: hidden; }
+  .kelimeler { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .kelimeler th, .kelimeler td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--cizgi); vertical-align: top; }
+  .kelimeler tr:last-child td { border-bottom: 0; }
+  .kelimeler th { background: var(--cukur); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--soluk); }
+  .kelimeler .k { font-weight: 800; }
+  .kelimeler .o { color: var(--mavi); }
+  .kelimeler .t { color: var(--soluk); font-size: 14px; }
+  .kanca-rozet { display: inline-block; font-size: 12px; font-weight: 800; background: var(--isaret); color: var(--isaret-yazi);
+    border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 2px; }
+  .yol { font-size: 14px; color: var(--soluk); padding-top: 24px; }
+  .yol a { color: var(--soluk); }
+  .kelime-ust { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 40px; align-items: start; padding-block: 24px 56px; }
+  .kelime-ust img { width: 100%; height: auto; border-radius: 22px; background: #fff; border: 1px solid var(--cizgi); }
+  .kelime-ust h2 { font-size: 26px; margin-top: 28px; }
+  .cevap { font-size: 21px; margin: 0 0 16px; }
+  .cevap .okunus { color: var(--mavi); font-weight: 700; }
+  .cevap .tur { color: var(--soluk); font-size: 16px; }
+  .ornek-cumle { background: var(--cukur); border-radius: 14px; padding: 12px 16px; font-weight: 700; }
+  .ornek-cumle span { display: block; color: var(--soluk); font-weight: 400; }
+  @media (max-width: 760px) {
+    .kelime-ust, .ornek-kart { grid-template-columns: minmax(0, 1fr); }
+    .kelime-ust img, .ornek-kart img { max-width: 420px; }
+    .kelimeler .t-sutun { display: none; }
+  }
+
+  /* 1315: sınav kelimeleri sayfaları (taslak pipeline/sheets/1315/, Fırat onayı 23 Kas 2026); renkler ve köşeler sitenin. */
+  .geri-sayim { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; margin: 0 0 24px;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 18px; padding: 16px 20px; box-shadow: var(--golge); max-width: 620px; }
+  .geri-sayim.sayisiz { grid-template-columns: minmax(0, 1fr); }
+  .geri-sayim .gs-sayi { text-align: center; background: var(--mavi-yumusak); color: var(--mavi); border-radius: 14px; padding: 8px 14px; }
+  .geri-sayim .gs-sayi b { display: block; font-size: 40px; line-height: 1; font-weight: 900; }
+  .geri-sayim .gs-sayi span { font-size: 13px; font-weight: 800; }
+  .geri-sayim .gs-metin b { display: block; font-size: 18px; }
+  .geri-sayim .gs-metin span { display: block; color: var(--soluk); font-size: 15px; }
+  .ust-alan .dugmeler { margin-bottom: 28px; }
+  .ust-alan .yol { padding-top: 0; margin: 0 0 14px; }
+  .sinav-rozet { justify-self: start; font-size: 13px; font-weight: 800; background: var(--cukur); color: var(--soluk); border-radius: 999px; padding: 3px 10px; }
+  .kart { scroll-margin-top: 80px; }
+  .sinav-kartlar .kart img { height: auto; }
+  .yazi p.not { font-size: 14px; }
+  .kelimeler td { vertical-align: baseline; }
+  .kelimeler td.n { color: var(--soluk); font-size: 14px; width: 1%; white-space: nowrap; }
+  .kelimeler td.s { white-space: nowrap; font-weight: 700; }
+  .kelimeler .k a { text-decoration: none; }
+  .kelimeler .o-ic { display: none; }
+  /* Bilgisayarda 10 kart 2 sütun × 5 satır, resim solda. */
+  @media (min-width: 881px) {
+    .kartlar.sinav-kartlar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sinav-kartlar .kart { flex-direction: row; align-items: center; }
+    .sinav-kartlar .kart img { width: 230px; flex: none; }
+    .sinav-kartlar .kart-govde { padding: 18px 20px 18px 8px; }
+  }
+  @media (max-width: 880px) {
+    .sinav-kartlar .kart img { aspect-ratio: 4 / 3; }
+    .adimlar { grid-template-columns: minmax(0, 1fr); }
+  }
+  /* Telefonda okunuş kelimenin altına iner: tablo üç sütuna sığar, sayı sütunu görünür kalır. */
+  @media (max-width: 600px) {
+    .kelimeler .o-sutun, .kelimeler td.o { display: none; }
+    .kelimeler .o-ic { display: block; color: var(--mavi); font-weight: 400; font-size: 14px; }
+  }
+  @media (max-width: 480px) {
+    .geri-sayim { gap: 14px; padding: 14px; }
+    .geri-sayim .gs-sayi b { font-size: 34px; }
+    .kelimeler { font-size: 15px; }
+    .kelimeler th, .kelimeler td { padding: 8px 7px; }
+  }
+</style>
+<link rel="canonical" href="https://kelimekancasi.com/yokdil-kelimeleri.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kelimekancasi.com/#marka","name":"Kelime Kancası","alternateName":["KelimeKancasi","kelimekancasi"],"url":"https://kelimekancasi.com/","logo":"https://kelimekancasi.com/favicon.png","email":"info@kelimekancasi.com","sameAs":["https://www.youtube.com/@kelimekancasi","https://www.instagram.com/kelimekancasi","https://www.tiktok.com/@kelimekancasi"]},{"@type":"Article","@id":"https://kelimekancasi.com/yokdil-kelimeleri.html#yazi","headline":"YÖKDİL kelimeleri: en sık çıkan 100 kelime","description":"Çıkmış 38 YÖKDİL sınavında en çok geçen 100 İngilizce kelime, Türkçe anlamları ve okunuşlarıyla; 10 kelimenin kancası, hikâyesi ve resmi.","inLanguage":"tr","image":["https://kelimekancasi.com/resim/increase.webp","https://kelimekancasi.com/resim/prevent.webp","https://kelimekancasi.com/resim/amount.webp","https://kelimekancasi.com/resim/reduce.webp","https://kelimekancasi.com/resim/evidence.webp","https://kelimekancasi.com/resim/decrease.webp","https://kelimekancasi.com/resim/climate.webp","https://kelimekancasi.com/resim/widely.webp","https://kelimekancasi.com/resim/drug.webp","https://kelimekancasi.com/resim/throughout.webp"],"datePublished":"2026-11-23","dateModified":"2026-11-23","author":{"@id":"https://kelimekancasi.com/#marka"},"publisher":{"@id":"https://kelimekancasi.com/#marka"},"mainEntityOfPage":"https://kelimekancasi.com/yokdil-kelimeleri.html"},{"@type":"DefinedTermSet","@id":"https://kelimekancasi.com/yokdil-kelimeleri.html#liste","name":"En sık çıkan 100 YÖKDİL kelimesi","url":"https://kelimekancasi.com/yokdil-kelimeleri.html","inLanguage":"tr","publisher":{"@id":"https://kelimekancasi.com/#marka"},"hasDefinedTerm":[{"@type":"DefinedTerm","name":"help","description":"yardım etmek, katkıda bulunmak (okunuş: help)"},{"@type":"DefinedTerm","name":"during","description":"sırasında, boyunca (okunuş: dyuring)"},{"@type":"DefinedTerm","name":"found","description":"kurmak (okunuş: faund)"},{"@type":"DefinedTerm","name":"around","description":"yaklaşık, civarında (okunuş: ıraund)"},{"@type":"DefinedTerm","name":"increase","description":"artırmak, artmak (okunuş: inkris)"},{"@type":"DefinedTerm","name":"individual","description":"bireysel, birey (okunuş: indıvicuıl)"},{"@type":"DefinedTerm","name":"improve","description":"geliştirmek, iyileştirmek (okunuş: imprüv)"},{"@type":"DefinedTerm","name":"condition","description":"durum, koşul (okunuş: kındişın)"},{"@type":"DefinedTerm","name":"require","description":"gerektirmek, şart koşmak (okunuş: rikuayır)"},{"@type":"DefinedTerm","name":"prevent","description":"önlemek, engellemek (okunuş: privent)"},{"@type":"DefinedTerm","name":"amount","description":"miktar, tutar (okunuş: ımaunt)"},{"@type":"DefinedTerm","name":"reduce","description":"azaltmak, düşürmek (okunuş: ridyuus)"},{"@type":"DefinedTerm","name":"disorder","description":"bozukluk, düzensizlik (okunuş: disordır)"},{"@type":"DefinedTerm","name":"development","description":"gelişme, kalkınma (okunuş: divelopmınt)"},{"@type":"DefinedTerm","name":"environment","description":"çevre, ortam (okunuş: invayrınmınt)"},{"@type":"DefinedTerm","name":"process","description":"süreç, işlem (okunuş: proses)"},{"@type":"DefinedTerm","name":"affect","description":"etkilemek (okunuş: ıfekt)"},{"@type":"DefinedTerm","name":"relate","description":"ilişkilendirmek, ilgili olmak (okunuş: rileyt)"},{"@type":"DefinedTerm","name":"throughout","description":"boyunca, baştan sona (okunuş: sruaut)"},{"@type":"DefinedTerm","name":"consider","description":"düşünmek, göz önünde bulundurmak (okunuş: kınsidır)"},{"@type":"DefinedTerm","name":"rather","description":"oldukça, daha doğrusu (okunuş: radır)"},{"@type":"DefinedTerm","name":"across","description":"genelinde, boyunca (okunuş: ıkros)"},{"@type":"DefinedTerm","name":"impact","description":"etki, çarpma (okunuş: impekt)"},{"@type":"DefinedTerm","name":"environmental","description":"çevresel, çevreyle ilgili (okunuş: invayrınmentıl)"},{"@type":"DefinedTerm","name":"treat","description":"tedavi etmek, davranmak (okunuş: triit)"},{"@type":"DefinedTerm","name":"researcher","description":"araştırmacı (okunuş: risörçır)"},{"@type":"DefinedTerm","name":"contribute","description":"katkıda bulunmak, katkı sağlamak (okunuş: kıntribyut)"},{"@type":"DefinedTerm","name":"towards","description":"-e doğru, yönünde (okunuş: tıvordz)"},{"@type":"DefinedTerm","name":"evidence","description":"kanıt, delil (okunuş: evidıns)"},{"@type":"DefinedTerm","name":"contrary","description":"aksine, zıt (okunuş: kontreri)"},{"@type":"DefinedTerm","name":"vary","description":"değişmek, farklılık göstermek (okunuş: veri)"},{"@type":"DefinedTerm","name":"specific","description":"belirli, özgü (okunuş: spisifik)"},{"@type":"DefinedTerm","name":"nutrient","description":"besin maddesi, besin (okunuş: nuutriınt)"},{"@type":"DefinedTerm","name":"numerous","description":"sayısız, çok sayıda (okunuş: nuumırıs)"},{"@type":"DefinedTerm","name":"suggest","description":"önermek, ima etmek (okunuş: sıcest)"},{"@type":"DefinedTerm","name":"limit","description":"sınırlamak, kısıtlamak (okunuş: limit)"},{"@type":"DefinedTerm","name":"against","description":"karşı, aleyhine (okunuş: ıgenst)"},{"@type":"DefinedTerm","name":"advance","description":"ilerlemek, ilerleme (okunuş: ıdvens)"},{"@type":"DefinedTerm","name":"generally","description":"genellikle, genel olarak (okunuş: cenırıli)"},{"@type":"DefinedTerm","name":"particular","description":"belirli, özel (okunuş: pırtikyulır)"},{"@type":"DefinedTerm","name":"consequence","description":"sonuç, akıbet (okunuş: konsikuıns)"},{"@type":"DefinedTerm","name":"trigger","description":"tetiklemek, başlatmak (okunuş: trigır)"},{"@type":"DefinedTerm","name":"significant","description":"önemli, anlamlı (okunuş: signifikınt)"},{"@type":"DefinedTerm","name":"benefit","description":"fayda, yarar (okunuş: benıfit)"},{"@type":"DefinedTerm","name":"purpose","description":"amaç, hedef (okunuş: pörpıs)"},{"@type":"DefinedTerm","name":"treatment","description":"tedavi, muamele (okunuş: tritmınt)"},{"@type":"DefinedTerm","name":"decline","description":"reddetmek (okunuş: diklayn)"},{"@type":"DefinedTerm","name":"shape","description":"şekillendirmek, biçim vermek (okunuş: şeyp)"},{"@type":"DefinedTerm","name":"attempt","description":"girişim, teşebbüs (okunuş: ıtempt)"},{"@type":"DefinedTerm","name":"instance","description":"örnek, durum (okunuş: instıns)"},{"@type":"DefinedTerm","name":"essential","description":"temel, gerekli (okunuş: isenşıl)"},{"@type":"DefinedTerm","name":"decrease","description":"azalmak, azaltmak (okunuş: diikriis)"},{"@type":"DefinedTerm","name":"account","description":"(account for) oluşturmak, açıklamak (okunuş: ıkaunt)"},{"@type":"DefinedTerm","name":"difficulty","description":"zorluk, güçlük (okunuş: difikılti)"},{"@type":"DefinedTerm","name":"range","description":"yelpaze, çeşitlilik (okunuş: reync)"},{"@type":"DefinedTerm","name":"discover","description":"keşfetmek, ortaya çıkarmak (okunuş: diskavır)"},{"@type":"DefinedTerm","name":"effective","description":"etkili, etkin (okunuş: ifektiv)"},{"@type":"DefinedTerm","name":"species","description":"tür, canlı türü (okunuş: spiişiiz)"},{"@type":"DefinedTerm","name":"practice","description":"uygulama, pratik (okunuş: prektis)"},{"@type":"DefinedTerm","name":"identify","description":"belirlemek, saptamak (okunuş: aydentifay)"},{"@type":"DefinedTerm","name":"available","description":"mevcut, elde edilebilir (okunuş: ıveylıbıl)"},{"@type":"DefinedTerm","name":"consume","description":"tüketmek (okunuş: kınsuum)"},{"@type":"DefinedTerm","name":"movement","description":"hareket, akım (okunuş: muvmınt)"},{"@type":"DefinedTerm","name":"exist","description":"var olmak, mevcut olmak (okunuş: igzist)"},{"@type":"DefinedTerm","name":"decade","description":"on yıl, on yıllık dönem (okunuş: dekeyd)"},{"@type":"DefinedTerm","name":"growth","description":"büyüme, artış (okunuş: grous)"},{"@type":"DefinedTerm","name":"supply","description":"tedarik etmek, sağlamak (okunuş: saplay)"},{"@type":"DefinedTerm","name":"release","description":"salmak, serbest bırakmak (okunuş: rilis)"},{"@type":"DefinedTerm","name":"eventually","description":"sonunda, nihayetinde (okunuş: iivençuıli)"},{"@type":"DefinedTerm","name":"recognise","description":"tanımak, fark etmek (okunuş: rekıgnayz)"},{"@type":"DefinedTerm","name":"belief","description":"inanç, inanış (okunuş: biliif)"},{"@type":"DefinedTerm","name":"complex","description":"karmaşık, çok yönlü (okunuş: kompleks)"},{"@type":"DefinedTerm","name":"structure","description":"yapı, bina (okunuş: straktçır)"},{"@type":"DefinedTerm","name":"climate","description":"iklim, hava koşulları (okunuş: klaymıt)"},{"@type":"DefinedTerm","name":"concept","description":"kavram, anlayış (okunuş: konsept)"},{"@type":"DefinedTerm","name":"link","description":"bağlantı, bağ (okunuş: link)"},{"@type":"DefinedTerm","name":"widely","description":"yaygın olarak, geniş çapta (okunuş: vaydli)"},{"@type":"DefinedTerm","name":"receive","description":"almak, kabul etmek (okunuş: risiv)"},{"@type":"DefinedTerm","name":"excessive","description":"aşırı, haddinden fazla (okunuş: ıksesiv)"},{"@type":"DefinedTerm","name":"oppose","description":"karşı çıkmak, karşı olmak (okunuş: ıpouz)"},{"@type":"DefinedTerm","name":"emotional","description":"duygusal, duyguya dayalı (okunuş: imouşınıl)"},{"@type":"DefinedTerm","name":"drug","description":"ilaç, etken madde (okunuş: drag)"},{"@type":"DefinedTerm","name":"extremely","description":"son derece, aşırı derecede (okunuş: ikstrimli)"},{"@type":"DefinedTerm","name":"skin","description":"cilt, deri (okunuş: skin)"},{"@type":"DefinedTerm","name":"relatively","description":"nispeten, görece (okunuş: relıtivli)"},{"@type":"DefinedTerm","name":"remove","description":"kaldırmak, gidermek (okunuş: rimuuv)"},{"@type":"DefinedTerm","name":"behalf","description":"adına, yerine (okunuş: bihaaf)"},{"@type":"DefinedTerm","name":"reveal","description":"ortaya çıkarmak, açığa vurmak (okunuş: rivil)"},{"@type":"DefinedTerm","name":"maintain","description":"sürdürmek, korumak (okunuş: meynteyn)"},{"@type":"DefinedTerm","name":"completely","description":"tamamen, büsbütün (okunuş: kımplitli)"},{"@type":"DefinedTerm","name":"public","description":"kamusal, halka açık (okunuş: pablik)"},{"@type":"DefinedTerm","name":"primary","description":"birincil, temel (okunuş: praymeri)"},{"@type":"DefinedTerm","name":"responsible","description":"sorumlu, yükümlü (okunuş: rispansıbıl)"},{"@type":"DefinedTerm","name":"pattern","description":"desen, örnek (okunuş: petırn)"},{"@type":"DefinedTerm","name":"attract","description":"çekmek, cezbetmek (okunuş: ıtrekt)"},{"@type":"DefinedTerm","name":"beyond","description":"ötesinde, ötesine (okunuş: biyond)"},{"@type":"DefinedTerm","name":"increasingly","description":"giderek artan şekilde, gittikçe daha fazla (okunuş: inkrisingli)"},{"@type":"DefinedTerm","name":"trade","description":"ticaret, alışveriş (okunuş: treyd)"},{"@type":"DefinedTerm","name":"typically","description":"genellikle, tipik olarak (okunuş: tipikli)"},{"@type":"DefinedTerm","name":"element","description":"öğe, unsur (okunuş: elımınt)"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"YÖKDİL'de en çok hangi kelimeler çıkıyor?","acceptedAnswer":{"@type":"Answer","text":"Saydığımız 38 YÖKDİL sınavında en çok help (help), during (dyuring) ve found (faund) çıkıyor. En sık çıkan 100 kelimenin tamamı yukarıdaki listede."}},{"@type":"Question","name":"YÖKDİL'in alanlarında kelimeler farklı mı?","acceptedAnswer":{"@type":"Answer","text":"Sık çıkan kelimelerin çoğu üç alanda da geçiyor: bu listedeki 100 kelimenin 97 tanesi Fen Bilimleri, Sağlık Bilimleri ve Sosyal Bilimler sınavlarının üçünde de çıktı. Listedeki sayı üç alanın toplamıdır."}},{"@type":"Question","name":"Sıradaki YÖKDİL ne zaman?","acceptedAnswer":{"@type":"Answer","text":"ÖSYM'nin 2027 takvimine göre sıradaki sınav YÖKDİL/1: 28 Şubat 2027 Pazar. Ondan sonraki YÖKDİL/2: 25 Temmuz 2027 Pazar. e-YÖKDİL günleri: 29 Mayıs 2027 (Sosyal), 30 Mayıs 2027 (Sağlık) ve 5 Haziran 2027 (Fen)."}},{"@type":"Question","name":"Liste nasıl hazırlandı?","acceptedAnswer":{"@type":"Answer","text":"ÖSYM'nin yayımladığı 38 YÖKDİL soru kitapçığında geçen her kelimeyi saydık. Sayı, kelimenin bu 38 sınavın kaçında çıktığını gösterir. Herkesin bildiği en temel kelimeler bu listede yok: that (det), make (meyk) ve more (moor) gibi kelimeler en sık kullanılan 1000 kelime listesinde."}},{"@type":"Question","name":"Kelime Kancası ÖSYM'nin uygulaması mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Kelime Kancası'nın ÖSYM ile bir bağlantısı yoktur; sınav adlarını yalnız hangi sınava hazırlandığını anlatmak için kullanırız."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kelimekancasi.com/"},{"@type":"ListItem","position":2,"name":"YÖKDİL kelimeleri","item":"https://kelimekancasi.com/yokdil-kelimeleri.html"}]}]}</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a9b7e9092d5f446ebcebf6b8c338797f"}'></script>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="/"><img src="/favicon.png" alt="" width="34" height="34">Kelime Kancası</a>
+    <nav class="menu" aria-label="Sayfalar">
+      <a href="/ingilizce-kelime-ezberleme.html">Nasıl ezberlenir?</a>
+      <a href="/en-sik-kullanilan-1000-ingilizce-kelime.html">1000 kelime</a>
+      <a href="https://play.google.com/store/apps/details?id=com.kelimekancasi.app">Uygulamayı dene</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="kap ust-alan">
+    <p class="yol"><a href="/">Ana sayfa</a> › YÖKDİL kelimeleri</p>
+    <span class="etiket">Sınav kelimeleri</span>
+    <h1>YÖKDİL kelimeleri: en sık çıkan 100 kelime</h1>
+    <p class="vaat">Çıkmış 38 YÖKDİL sınavında en çok geçen kelimeler, Türkçe anlamları ve okunuşlarıyla. 10 tanesinin kancası, hikâyesi ve resmi aşağıda.</p>
+    <div class="geri-sayim" data-oturumlar="[{&quot;gun&quot;:&quot;2027-02-28&quot;,&quot;b&quot;:&quot;Sıradaki YÖKDİL: 28 Şubat 2027 Pazar&quot;,&quot;s&quot;:&quot;YÖKDİL/1 · sonra 25 Temmuz 2027 (YÖKDİL/2)&quot;},{&quot;gun&quot;:&quot;2027-07-25&quot;,&quot;b&quot;:&quot;Sıradaki YÖKDİL: 25 Temmuz 2027 Pazar&quot;,&quot;s&quot;:&quot;YÖKDİL/2 · sonra Mart 2028 (tahmini) (YÖKDİL/1)&quot;},{&quot;gun&quot;:&quot;2028-03-12&quot;,&quot;tahmini&quot;:true,&quot;b&quot;:&quot;Sıradaki YÖKDİL: Mart 2028 (tahmini)&quot;,&quot;s&quot;:&quot;YÖKDİL/1 · kesin gün ÖSYM takvimiyle belli olur&quot;}]" data-bos="Sıradaki YÖKDİL tarihi ÖSYM takvimi açıklanınca burada olur.">
+      <div class="gs-sayi"><b>97</b><span>gün kaldı</span></div>
+      <div class="gs-metin"><b>Sıradaki YÖKDİL: 28 Şubat 2027 Pazar</b><span>YÖKDİL/1 · sonra 25 Temmuz 2027 (YÖKDİL/2)</span></div>
+    </div>
+    <div class="dugmeler">
+          <a class="dugme ana" href="https://play.google.com/store/apps/details?id=com.kelimekancasi.app" rel="noopener">Google Play'den indir</a>
+          <a class="dugme yakinda" href="https://apps.apple.com/tr/app/id6816336789" rel="noopener">📱 App Store'dan indir</a>
+        </div>
+    <div class="kisa-cevap">
+      <b>Bu liste nedir?</b>
+      ÖSYM'nin yayımladığı 38 YÖKDİL sınavının sorularında geçen her kelimeyi tek tek saydık. Listedeki sayı, kelimenin bu 38 sınavın kaçında çıktığını gösterir. YÖKDİL üç alanda yapılır; saydığımız sınavlar: Fen Bilimleri 12, Sağlık Bilimleri 13, Sosyal Bilimler 13. Listedeki sayı üç alanın toplamıdır. e-YÖKDİL, aynı sınavın bilgisayarda yapılan hâlidir.
+    </div>
+  </div>
+
+  <section>
+    <div class="kap">
+      <p class="ust-baslik">Örnek kartlar</p>
+      <h2>10 YÖKDİL kelimesi: kanca, hikâye ve resim</h2>
+      <p class="alt-baslik">Her kelime, Türkçede bildiğin bir kelimeye (kanca) bağlanır. Hikâyedeki sahneyi gözünde canlandır; kelimenin anlamı sahnenin sonunda.</p>
+      <div class="kartlar sinav-kartlar">
+        <article class="kart" id="kart-increase">
+          <img src="/resim/increase.webp" alt="increase kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>increase <span class="okunus">(inkris)</span></h3>
+            <p class="anlam-yazi">artırmak, artmak</p>
+            <span class="sinav-rozet">📊 23 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>İN + KREŞ</mark></p>
+            <p class="hikaye"><mark>İN</mark> tartıdan aslanım, <mark>KREŞ</mark> yemekleriyle kilon <b>ARTMIŞ</b>!</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-prevent">
+          <img src="/resim/prevent.webp" alt="prevent kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>prevent <span class="okunus">(privent)</span></h3>
+            <p class="anlam-yazi">önlemek, engellemek</p>
+            <span class="sinav-rozet">📊 21 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>PRİZ + VANTİLATÖR</mark></p>
+            <p class="hikaye"><mark>PRİZ</mark>den <mark>VANTİLATÖR</mark>ün fişini çek, kazayı <b>ÖNLE</b>!</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-amount">
+          <img src="/resim/amount.webp" alt="amount kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>amount <span class="okunus">(ımaunt)</span></h3>
+            <p class="anlam-yazi">miktar, tutar</p>
+            <span class="sinav-rozet">📊 21 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>AMAN + UNUTMA</mark></p>
+            <p class="hikaye"><mark>AMAN</mark> <mark>UNUTMA</mark>, kekte şekerin <b>MİKTARI</b> önemli!</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-reduce">
+          <img src="/resim/reduce.webp" alt="reduce kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>reduce <span class="okunus">(ridyuus)</span></h3>
+            <p class="anlam-yazi">azaltmak, düşürmek</p>
+            <span class="sinav-rozet">📊 20 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>RED + ÜÇE</mark></p>
+            <p class="hikaye"><mark>RED</mark> kararları finalist sayısını <mark>ÜÇE</mark> <b>DÜŞÜRDÜ</b>.</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-evidence">
+          <img src="/resim/evidence.webp" alt="evidence kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>evidence <span class="okunus">(evidıns)</span></h3>
+            <p class="anlam-yazi">kanıt, delil, belirti</p>
+            <span class="sinav-rozet">📊 17 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>EVİ + DANS</mark></p>
+            <p class="hikaye"><mark>EVİ</mark>nde <mark>DANS</mark> etmemiş mi? Parkedeki izler <b>KANIT</b>!</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-decrease">
+          <img src="/resim/decrease.webp" alt="decrease kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>decrease <span class="okunus">(diikriis)</span></h3>
+            <p class="anlam-yazi">azalmak, azaltmak, azalma</p>
+            <span class="sinav-rozet">📊 15 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>DİKERİZ</mark></p>
+            <p class="hikaye"><mark>DİKERİZ</mark> yırtıkları, dolaptaki delikli kıyafetler <b>AZALIR</b>.</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-climate">
+          <img src="/resim/climate.webp" alt="climate kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>climate <span class="okunus">(klaymıt)</span></h3>
+            <p class="anlam-yazi">iklim, hava koşulları</p>
+            <span class="sinav-rozet">📊 13 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>KLİMA + TEMİZLİĞİ</mark></p>
+            <p class="hikaye"><mark>KLİMA</mark> <mark>TEMİZLİĞİ</mark> işi en çok sıcak <b>İKLİMDE</b> kazandırır.</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-widely">
+          <img src="/resim/widely.webp" alt="widely kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>widely <span class="okunus">(vaydli)</span></h3>
+            <p class="anlam-yazi">yaygın olarak, geniş çapta, genellikle</p>
+            <span class="sinav-rozet">📊 13 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>VADELİ</mark></p>
+            <p class="hikaye"><mark>VADELİ</mark> satış başlayınca o telefon <b>YAYGINLAŞTI</b>.</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-drug">
+          <img src="/resim/drug.webp" alt="drug kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>drug <span class="okunus">(drag)</span></h3>
+            <p class="anlam-yazi">ilaç, etken madde</p>
+            <span class="sinav-rozet">📊 13 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>DURAĞI</mark></p>
+            <p class="hikaye"><mark>DURAĞI</mark> geçme kaptan, eczanede <b>İLACIM</b> bekliyor!</p>
+          </div>
+        </article>
+        <article class="kart" id="kart-throughout">
+          <img src="/resim/throughout.webp" alt="throughout kelimesinin hikâyesini anlatan çizim" width="512" height="512" loading="lazy">
+          <div class="kart-govde">
+            <h3>throughout <span class="okunus">(sruaut)</span></h3>
+            <p class="anlam-yazi">boyunca, baştan sona</p>
+            <span class="sinav-rozet">📊 19 / 38 YÖKDİL sınavında</span>
+            <p class="kart-kanca">Kanca: <mark>SURAT</mark></p>
+            <p class="hikaye"><mark>SURAT</mark>ı bütün tatil <b>BOYUNCA</b> asıktı.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="acik">
+    <div class="kap">
+      <p class="ust-baslik">Nasıl çalışılır?</p>
+      <h2>Bir kelimeyi üç adımda öğren</h2>
+      <div class="adimlar">
+        <div class="adim"><div class="no">1</div><h3>Kancayı oku</h3><p><b>decrease</b> (diikriis) kelimesinin sesi, zaten bildiğin bir Türkçe kelimeye benziyor: <mark>DİKERİZ</mark>. Buna kanca diyoruz.</p></div>
+        <div class="adim"><div class="no">2</div><h3>Sahneyi canlandır</h3><p>Hikâyeyi birkaç saniye gözünde canlandır: “Dikeriz yırtıkları, dolaptaki delikli kıyafetler azalır.” Anlamı: azalmak.</p></div>
+        <div class="adim"><div class="no">3</div><h3>Zamanında tekrar et</h3><p>Kelimeyi unutmak üzereyken bir daha gör. Uygulama her kelimenin tekrar gününü kendisi tutar.</p></div>
+      </div>
+      <p class="not">Yöntemin ayrıntısı: <a href="/ingilizce-kelime-ezberleme.html">İngilizce kelime nasıl ezberlenir?</a></p>
+    </div>
+  </section>
+
+  <section class="liste-bolumu" id="liste">
+    <div class="kap">
+      <div class="yazi">
+        <p class="ust-baslik">Kelime listesi</p>
+        <h2>En sık çıkan 100 YÖKDİL kelimesi</h2>
+        <p>Çok çıkandan aza doğru. Son sütun, kelimenin çıkmış 38 YÖKDİL sınavından kaçında geçtiği. <span class="kanca-rozet">örnek kart</span> işaretli kelimelerin kartı yukarıda.</p>
+      </div>
+      <div class="blok">
+        <div class="tablo">
+          <table class="kelimeler">
+            <thead><tr><th>#</th><th>Kelime</th><th class="o-sutun">Okunuş</th><th>Anlamı</th><th>YÖKDİL'de</th></tr></thead>
+            <tbody>
+              <tr><td class="n">1</td><td class="k">help<span class="o-ic">(help)</span></td><td class="o">help</td><td>yardım etmek, katkıda bulunmak</td><td class="s">27 / 38</td></tr>
+              <tr><td class="n">2</td><td class="k">during<span class="o-ic">(dyuring)</span></td><td class="o">dyuring</td><td>sırasında, boyunca</td><td class="s">25 / 38</td></tr>
+              <tr><td class="n">3</td><td class="k">found<span class="o-ic">(faund)</span></td><td class="o">faund</td><td>kurmak</td><td class="s">24 / 38</td></tr>
+              <tr><td class="n">4</td><td class="k">around<span class="o-ic">(ıraund)</span></td><td class="o">ıraund</td><td>yaklaşık, civarında</td><td class="s">24 / 38</td></tr>
+              <tr><td class="n">5</td><td class="k"><a href="#kart-increase">increase<span class="o-ic">(inkris)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">inkris</td><td>artırmak, artmak</td><td class="s">23 / 38</td></tr>
+              <tr><td class="n">6</td><td class="k">individual<span class="o-ic">(indıvicuıl)</span></td><td class="o">indıvicuıl</td><td>bireysel, birey</td><td class="s">23 / 38</td></tr>
+              <tr><td class="n">7</td><td class="k">improve<span class="o-ic">(imprüv)</span></td><td class="o">imprüv</td><td>geliştirmek, iyileştirmek</td><td class="s">23 / 38</td></tr>
+              <tr><td class="n">8</td><td class="k">condition<span class="o-ic">(kındişın)</span></td><td class="o">kındişın</td><td>durum, koşul</td><td class="s">22 / 38</td></tr>
+              <tr><td class="n">9</td><td class="k">require<span class="o-ic">(rikuayır)</span></td><td class="o">rikuayır</td><td>gerektirmek, şart koşmak</td><td class="s">22 / 38</td></tr>
+              <tr><td class="n">10</td><td class="k"><a href="#kart-prevent">prevent<span class="o-ic">(privent)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">privent</td><td>önlemek, engellemek</td><td class="s">21 / 38</td></tr>
+              <tr><td class="n">11</td><td class="k"><a href="#kart-amount">amount<span class="o-ic">(ımaunt)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">ımaunt</td><td>miktar, tutar</td><td class="s">21 / 38</td></tr>
+              <tr><td class="n">12</td><td class="k"><a href="#kart-reduce">reduce<span class="o-ic">(ridyuus)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">ridyuus</td><td>azaltmak, düşürmek</td><td class="s">20 / 38</td></tr>
+              <tr><td class="n">13</td><td class="k">disorder<span class="o-ic">(disordır)</span></td><td class="o">disordır</td><td>bozukluk, düzensizlik</td><td class="s">20 / 38</td></tr>
+              <tr><td class="n">14</td><td class="k">development<span class="o-ic">(divelopmınt)</span></td><td class="o">divelopmınt</td><td>gelişme, kalkınma</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">15</td><td class="k">environment<span class="o-ic">(invayrınmınt)</span></td><td class="o">invayrınmınt</td><td>çevre, ortam</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">16</td><td class="k">process<span class="o-ic">(proses)</span></td><td class="o">proses</td><td>süreç, işlem</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">17</td><td class="k">affect<span class="o-ic">(ıfekt)</span></td><td class="o">ıfekt</td><td>etkilemek</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">18</td><td class="k">relate<span class="o-ic">(rileyt)</span></td><td class="o">rileyt</td><td>ilişkilendirmek, ilgili olmak</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">19</td><td class="k"><a href="#kart-throughout">throughout<span class="o-ic">(sruaut)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">sruaut</td><td>boyunca, baştan sona</td><td class="s">19 / 38</td></tr>
+              <tr><td class="n">20</td><td class="k">consider<span class="o-ic">(kınsidır)</span></td><td class="o">kınsidır</td><td>düşünmek, göz önünde bulundurmak</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">21</td><td class="k">rather<span class="o-ic">(radır)</span></td><td class="o">radır</td><td>oldukça, daha doğrusu</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">22</td><td class="k">across<span class="o-ic">(ıkros)</span></td><td class="o">ıkros</td><td>genelinde, boyunca</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">23</td><td class="k">impact<span class="o-ic">(impekt)</span></td><td class="o">impekt</td><td>etki, çarpma</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">24</td><td class="k">environmental<span class="o-ic">(invayrınmentıl)</span></td><td class="o">invayrınmentıl</td><td>çevresel, çevreyle ilgili</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">25</td><td class="k">treat<span class="o-ic">(triit)</span></td><td class="o">triit</td><td>tedavi etmek, davranmak</td><td class="s">18 / 38</td></tr>
+              <tr><td class="n">26</td><td class="k">researcher<span class="o-ic">(risörçır)</span></td><td class="o">risörçır</td><td>araştırmacı</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">27</td><td class="k">contribute<span class="o-ic">(kıntribyut)</span></td><td class="o">kıntribyut</td><td>katkıda bulunmak, katkı sağlamak</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">28</td><td class="k">towards<span class="o-ic">(tıvordz)</span></td><td class="o">tıvordz</td><td>-e doğru, yönünde</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">29</td><td class="k"><a href="#kart-evidence">evidence<span class="o-ic">(evidıns)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">evidıns</td><td>kanıt, delil</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">30</td><td class="k">contrary<span class="o-ic">(kontreri)</span></td><td class="o">kontreri</td><td>aksine, zıt</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">31</td><td class="k">vary<span class="o-ic">(veri)</span></td><td class="o">veri</td><td>değişmek, farklılık göstermek</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">32</td><td class="k">specific<span class="o-ic">(spisifik)</span></td><td class="o">spisifik</td><td>belirli, özgü</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">33</td><td class="k">nutrient<span class="o-ic">(nuutriınt)</span></td><td class="o">nuutriınt</td><td>besin maddesi, besin</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">34</td><td class="k">numerous<span class="o-ic">(nuumırıs)</span></td><td class="o">nuumırıs</td><td>sayısız, çok sayıda</td><td class="s">17 / 38</td></tr>
+              <tr><td class="n">35</td><td class="k">suggest<span class="o-ic">(sıcest)</span></td><td class="o">sıcest</td><td>önermek, ima etmek</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">36</td><td class="k">limit<span class="o-ic">(limit)</span></td><td class="o">limit</td><td>sınırlamak, kısıtlamak</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">37</td><td class="k">against<span class="o-ic">(ıgenst)</span></td><td class="o">ıgenst</td><td>karşı, aleyhine</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">38</td><td class="k">advance<span class="o-ic">(ıdvens)</span></td><td class="o">ıdvens</td><td>ilerlemek, ilerleme</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">39</td><td class="k">generally<span class="o-ic">(cenırıli)</span></td><td class="o">cenırıli</td><td>genellikle, genel olarak</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">40</td><td class="k">particular<span class="o-ic">(pırtikyulır)</span></td><td class="o">pırtikyulır</td><td>belirli, özel</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">41</td><td class="k">consequence<span class="o-ic">(konsikuıns)</span></td><td class="o">konsikuıns</td><td>sonuç, akıbet</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">42</td><td class="k">trigger<span class="o-ic">(trigır)</span></td><td class="o">trigır</td><td>tetiklemek, başlatmak</td><td class="s">16 / 38</td></tr>
+              <tr><td class="n">43</td><td class="k">significant<span class="o-ic">(signifikınt)</span></td><td class="o">signifikınt</td><td>önemli, anlamlı</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">44</td><td class="k">benefit<span class="o-ic">(benıfit)</span></td><td class="o">benıfit</td><td>fayda, yarar</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">45</td><td class="k">purpose<span class="o-ic">(pörpıs)</span></td><td class="o">pörpıs</td><td>amaç, hedef</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">46</td><td class="k">treatment<span class="o-ic">(tritmınt)</span></td><td class="o">tritmınt</td><td>tedavi, muamele</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">47</td><td class="k">decline<span class="o-ic">(diklayn)</span></td><td class="o">diklayn</td><td>reddetmek</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">48</td><td class="k">shape<span class="o-ic">(şeyp)</span></td><td class="o">şeyp</td><td>şekillendirmek, biçim vermek</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">49</td><td class="k">attempt<span class="o-ic">(ıtempt)</span></td><td class="o">ıtempt</td><td>girişim, teşebbüs</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">50</td><td class="k">instance<span class="o-ic">(instıns)</span></td><td class="o">instıns</td><td>örnek, durum</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">51</td><td class="k">essential<span class="o-ic">(isenşıl)</span></td><td class="o">isenşıl</td><td>temel, gerekli</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">52</td><td class="k"><a href="#kart-decrease">decrease<span class="o-ic">(diikriis)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">diikriis</td><td>azalmak, azaltmak</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">53</td><td class="k">account<span class="o-ic">(ıkaunt)</span></td><td class="o">ıkaunt</td><td>(account for) oluşturmak, açıklamak</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">54</td><td class="k">difficulty<span class="o-ic">(difikılti)</span></td><td class="o">difikılti</td><td>zorluk, güçlük</td><td class="s">15 / 38</td></tr>
+              <tr><td class="n">55</td><td class="k">range<span class="o-ic">(reync)</span></td><td class="o">reync</td><td>yelpaze, çeşitlilik</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">56</td><td class="k">discover<span class="o-ic">(diskavır)</span></td><td class="o">diskavır</td><td>keşfetmek, ortaya çıkarmak</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">57</td><td class="k">effective<span class="o-ic">(ifektiv)</span></td><td class="o">ifektiv</td><td>etkili, etkin</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">58</td><td class="k">species<span class="o-ic">(spiişiiz)</span></td><td class="o">spiişiiz</td><td>tür, canlı türü</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">59</td><td class="k">practice<span class="o-ic">(prektis)</span></td><td class="o">prektis</td><td>uygulama, pratik</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">60</td><td class="k">identify<span class="o-ic">(aydentifay)</span></td><td class="o">aydentifay</td><td>belirlemek, saptamak</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">61</td><td class="k">available<span class="o-ic">(ıveylıbıl)</span></td><td class="o">ıveylıbıl</td><td>mevcut, elde edilebilir</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">62</td><td class="k">consume<span class="o-ic">(kınsuum)</span></td><td class="o">kınsuum</td><td>tüketmek</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">63</td><td class="k">movement<span class="o-ic">(muvmınt)</span></td><td class="o">muvmınt</td><td>hareket, akım</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">64</td><td class="k">exist<span class="o-ic">(igzist)</span></td><td class="o">igzist</td><td>var olmak, mevcut olmak</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">65</td><td class="k">decade<span class="o-ic">(dekeyd)</span></td><td class="o">dekeyd</td><td>on yıl, on yıllık dönem</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">66</td><td class="k">growth<span class="o-ic">(grous)</span></td><td class="o">grous</td><td>büyüme, artış</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">67</td><td class="k">supply<span class="o-ic">(saplay)</span></td><td class="o">saplay</td><td>tedarik etmek, sağlamak</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">68</td><td class="k">release<span class="o-ic">(rilis)</span></td><td class="o">rilis</td><td>salmak, serbest bırakmak</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">69</td><td class="k">eventually<span class="o-ic">(iivençuıli)</span></td><td class="o">iivençuıli</td><td>sonunda, nihayetinde</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">70</td><td class="k">recognise<span class="o-ic">(rekıgnayz)</span></td><td class="o">rekıgnayz</td><td>tanımak, fark etmek</td><td class="s">14 / 38</td></tr>
+              <tr><td class="n">71</td><td class="k">belief<span class="o-ic">(biliif)</span></td><td class="o">biliif</td><td>inanç, inanış</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">72</td><td class="k">complex<span class="o-ic">(kompleks)</span></td><td class="o">kompleks</td><td>karmaşık, çok yönlü</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">73</td><td class="k">structure<span class="o-ic">(straktçır)</span></td><td class="o">straktçır</td><td>yapı, bina</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">74</td><td class="k"><a href="#kart-climate">climate<span class="o-ic">(klaymıt)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">klaymıt</td><td>iklim, hava koşulları</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">75</td><td class="k">concept<span class="o-ic">(konsept)</span></td><td class="o">konsept</td><td>kavram, anlayış</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">76</td><td class="k">link<span class="o-ic">(link)</span></td><td class="o">link</td><td>bağlantı, bağ</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">77</td><td class="k"><a href="#kart-widely">widely<span class="o-ic">(vaydli)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">vaydli</td><td>yaygın olarak, geniş çapta</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">78</td><td class="k">receive<span class="o-ic">(risiv)</span></td><td class="o">risiv</td><td>almak, kabul etmek</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">79</td><td class="k">excessive<span class="o-ic">(ıksesiv)</span></td><td class="o">ıksesiv</td><td>aşırı, haddinden fazla</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">80</td><td class="k">oppose<span class="o-ic">(ıpouz)</span></td><td class="o">ıpouz</td><td>karşı çıkmak, karşı olmak</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">81</td><td class="k">emotional<span class="o-ic">(imouşınıl)</span></td><td class="o">imouşınıl</td><td>duygusal, duyguya dayalı</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">82</td><td class="k"><a href="#kart-drug">drug<span class="o-ic">(drag)</span><span class="kanca-rozet">örnek kart</span></a></td><td class="o">drag</td><td>ilaç, etken madde</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">83</td><td class="k">extremely<span class="o-ic">(ikstrimli)</span></td><td class="o">ikstrimli</td><td>son derece, aşırı derecede</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">84</td><td class="k">skin<span class="o-ic">(skin)</span></td><td class="o">skin</td><td>cilt, deri</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">85</td><td class="k">relatively<span class="o-ic">(relıtivli)</span></td><td class="o">relıtivli</td><td>nispeten, görece</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">86</td><td class="k">remove<span class="o-ic">(rimuuv)</span></td><td class="o">rimuuv</td><td>kaldırmak, gidermek</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">87</td><td class="k">behalf<span class="o-ic">(bihaaf)</span></td><td class="o">bihaaf</td><td>adına, yerine</td><td class="s">13 / 38</td></tr>
+              <tr><td class="n">88</td><td class="k">reveal<span class="o-ic">(rivil)</span></td><td class="o">rivil</td><td>ortaya çıkarmak, açığa vurmak</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">89</td><td class="k">maintain<span class="o-ic">(meynteyn)</span></td><td class="o">meynteyn</td><td>sürdürmek, korumak</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">90</td><td class="k">completely<span class="o-ic">(kımplitli)</span></td><td class="o">kımplitli</td><td>tamamen, büsbütün</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">91</td><td class="k">public<span class="o-ic">(pablik)</span></td><td class="o">pablik</td><td>kamusal, halka açık</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">92</td><td class="k">primary<span class="o-ic">(praymeri)</span></td><td class="o">praymeri</td><td>birincil, temel</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">93</td><td class="k">responsible<span class="o-ic">(rispansıbıl)</span></td><td class="o">rispansıbıl</td><td>sorumlu, yükümlü</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">94</td><td class="k">pattern<span class="o-ic">(petırn)</span></td><td class="o">petırn</td><td>desen, örnek</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">95</td><td class="k">attract<span class="o-ic">(ıtrekt)</span></td><td class="o">ıtrekt</td><td>çekmek, cezbetmek</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">96</td><td class="k">beyond<span class="o-ic">(biyond)</span></td><td class="o">biyond</td><td>ötesinde, ötesine</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">97</td><td class="k">increasingly<span class="o-ic">(inkrisingli)</span></td><td class="o">inkrisingli</td><td>giderek artan şekilde, gittikçe daha fazla</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">98</td><td class="k">trade<span class="o-ic">(treyd)</span></td><td class="o">treyd</td><td>ticaret, alışveriş</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">99</td><td class="k">typically<span class="o-ic">(tipikli)</span></td><td class="o">tipikli</td><td>genellikle, tipik olarak</td><td class="s">12 / 38</td></tr>
+              <tr><td class="n">100</td><td class="k">element<span class="o-ic">(elımınt)</span></td><td class="o">elımınt</td><td>öğe, unsur</td><td class="s">12 / 38</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="not">Sayım ÖSYM'nin yayımladığı YÖKDİL soru kitapçıklarından yapıldı. Türkçe anlamlar ve okunuşlar Kelime Kancası'nındır.</p>
+    </div>
+  </section>
+
+  <section class="acik">
+    <div class="kap">
+      <p class="ust-baslik">Sorular</p>
+      <h2>Sık sorulanlar</h2>
+      <div class="sss">
+        <details>
+          <summary>YÖKDİL'de en çok hangi kelimeler çıkıyor?</summary>
+          <p>Saydığımız 38 YÖKDİL sınavında en çok help (help), during (dyuring) ve found (faund) çıkıyor. En sık çıkan 100 kelimenin tamamı yukarıdaki listede.</p>
+        </details>
+        <details>
+          <summary>YÖKDİL'in alanlarında kelimeler farklı mı?</summary>
+          <p>Sık çıkan kelimelerin çoğu üç alanda da geçiyor: bu listedeki 100 kelimenin 97 tanesi Fen Bilimleri, Sağlık Bilimleri ve Sosyal Bilimler sınavlarının üçünde de çıktı. Listedeki sayı üç alanın toplamıdır.</p>
+        </details>
+        <details>
+          <summary>Sıradaki YÖKDİL ne zaman?</summary>
+          <p>ÖSYM'nin 2027 takvimine göre sıradaki sınav YÖKDİL/1: 28 Şubat 2027 Pazar. Ondan sonraki YÖKDİL/2: 25 Temmuz 2027 Pazar. e-YÖKDİL günleri: 29 Mayıs 2027 (Sosyal), 30 Mayıs 2027 (Sağlık) ve 5 Haziran 2027 (Fen).</p>
+        </details>
+        <details>
+          <summary>Liste nasıl hazırlandı?</summary>
+          <p>ÖSYM'nin yayımladığı 38 YÖKDİL soru kitapçığında geçen her kelimeyi saydık. Sayı, kelimenin bu 38 sınavın kaçında çıktığını gösterir. Herkesin bildiği en temel kelimeler bu listede yok: that (det), make (meyk) ve more (moor) gibi kelimeler <a href="/en-sik-kullanilan-1000-ingilizce-kelime.html">en sık kullanılan 1000 kelime</a> listesinde.</p>
+        </details>
+        <details>
+          <summary>Kelime Kancası ÖSYM'nin uygulaması mı?</summary>
+          <p>Hayır. Kelime Kancası'nın ÖSYM ile bir bağlantısı yoktur; sınav adlarını yalnız hangi sınava hazırlandığını anlatmak için kullanırız.</p>
+        </details>
+      </div>
+      <div class="yazi cta-alan">
+      <div class="kutu cta">
+        <p class="kutu-baslik">Kelime Kancası · İleri Seviye</p>
+        <h2>YÖKDİL kelimelerini uygulamayla çalış</h2>
+        <p>İleri Seviye · Sınav İngilizcesi paketinde 1.768 sınav kelimesinin her biri için hazır kanca, hikâye, resim ve sesli telaffuz var. Sınavını ve alanını seçersen önce o alanın YÖKDİL sınavlarında çıkmış kelimeler gelir. İlk 20 kelime ücretsiz; hesap ve reklam yok.</p>
+        <div class="dugmeler">
+          <a class="dugme ana" href="https://play.google.com/store/apps/details?id=com.kelimekancasi.app" rel="noopener">Google Play'den indir</a>
+          <a class="dugme yakinda" href="https://apps.apple.com/tr/app/id6816336789" rel="noopener">📱 App Store'dan indir</a>
+        </div>
+      </div>
+      <p class="not">Kelime Kancası'nın ÖSYM ile bir bağlantısı yoktur; sınav adlarını yalnız hangi sınava hazırlandığını anlatmak için kullanırız.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap satirlar">
+    <div>
+      <b>Kelime Kancası</b>
+      <p>İngilizce kelimeleri hafıza kancaları, hikâyeler ve resimlerle öğreten, Türkiye'de bağımsız olarak geliştirilen bir uygulama.</p>
+    </div>
+    <div>
+      <b>Öğren</b>
+      <p><a href="/ingilizce-kelime-ezberleme.html">İngilizce kelime nasıl ezberlenir?</a></p>
+      <p><a href="/en-sik-kullanilan-1000-ingilizce-kelime.html">En sık kullanılan 1000 kelime</a></p>
+      <p>Sınav kelimeleri: <a href="/yds-kelimeleri.html">YDS</a> · <a href="/yokdil-kelimeleri.html">YÖKDİL</a> · <a href="/yks-dil-kelimeleri.html">YKS-DİL</a></p>
+    </div>
+    <div>
+      <b>Bilgi</b>
+      <p><a href="/">Ana sayfa</a></p>
+      <p><a href="/gizlilik.html">Gizlilik politikası</a> · <a href="/kosullar.html">Kullanım koşulları</a></p>
+      <p><a href="mailto:info@kelimekancasi.com">info@kelimekancasi.com</a></p>
+    </div>
+  </div>
+</footer>
+<script>
+  // 1315: gün sayısı site üretilirken yazılır; site her gün üretilmediği için ziyaretçinin gününe göre burada düzeltilir.
+  (function () {
+    var kutu = document.querySelector('.geri-sayim'); if (!kutu) return;
+    var sec = function geriSayimSec(liste, bugunMs) {
+  for (var i = 0; i < liste.length; i++) {
+    var fark = Math.round((Date.parse(liste[i].gun + 'T00:00:00Z') - bugunMs) / 86400000);
+    if (fark >= 1) return { o: liste[i], gun: liste[i].tahmini ? null : fark };
+  }
+  return null;
+};
+    var t = new Date();
+    var r = sec(JSON.parse(kutu.getAttribute('data-oturumlar')), Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()));
+    var sayi = kutu.querySelector('.gs-sayi'), b = kutu.querySelector('.gs-metin b'), s = kutu.querySelector('.gs-metin span');
+    var sayisiz = !r || r.gun === null;
+    sayi.hidden = sayisiz; kutu.classList.toggle('sayisiz', sayisiz);
+    if (!r) { b.textContent = kutu.getAttribute('data-bos'); s.textContent = ''; return; }
+    if (!sayisiz) sayi.querySelector('b').textContent = r.gun;
+    b.textContent = r.o.b; s.textContent = r.o.s;
+  })();
+</script>
+</body>
+</html>
