@@ -22,5 +22,10 @@
   "_baskaOnerDiller": "1016: \"✨ Başka öner\" satırının göründüğü arayüz dilleri (tr, es, pt, it, fr, id, ja, ko, en-es). Alan yoksa uygulama [\"tr\"] sayar. Bir dili açmak için sunucudaki YZ_ONERI_DILLER'e de eklenir (sunucu/wrangler.jsonc → npm run deploy); yalnız burada açılırsa sunucu reddeder.",
   "baskaOnerDiller": [
     "tr"
-  ]
+  ],
+  "_abonelik": "1378: abonelik planlarının (Tüm paketler: aylık/yıllık) uzaktan anahtarı. tr = Türkçe arayüz, yabanci = diğer bütün diller. true ya da platform başına {\"android\": true, \"ios\": false}. Alan yoksa ya da false ise ödeme ekranı bugünkü tek seferlik görünümde kalır (abonelik gizli; abone olmuş kullanıcının aboneliği yine çalışır). Apple ve Google abonelik ürünlerini onaylayınca açılır; sonra npm run site + site deposuna yükle.",
+  "abonelik": {
+    "tr": false,
+    "yabanci": false
+  }
 }
